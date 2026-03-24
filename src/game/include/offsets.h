@@ -3,11 +3,11 @@
 
 inline namespace Offsets {
     namespace Globals {
-        inline uintptr_t UWorld = 0x178D5418; // UWorld
-        inline uintptr_t UWorldXorKey = 0xFFFFFFFFDF234856uLL;
-        inline uintptr_t GNames = 0x17722E80; // GNames
-        inline uintptr_t GEngine = 0x178D6D90; // GEngine
-        inline uintptr_t Actors = 0x48; // Actors
+        inline uintptr_t UWorld = 0x19401C60; // UWorld
+        inline uintptr_t UWorldXorKey = 0x35E5647853A0CBFLL;
+        inline uintptr_t GNames = 0x192C1248; // GNames
+        inline uintptr_t GEngine = 0x194034B8; // GEngine
+        inline uintptr_t Actors = 0xA8; // Actors
         inline uintptr_t CameraLocation = 0x180; // CameraLocation
         inline uintptr_t CameraRotation = CameraLocation + 0x10; // CameraRotation
         inline uintptr_t CameraFov = 0x3B4; // CameraFov
